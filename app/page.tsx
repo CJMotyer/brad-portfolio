@@ -32,7 +32,7 @@ export default function Home() {
         <a className="wordmark" href="#top" aria-label="Brad Motyer home">BRAD <span>MOTYER</span></a>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-controls="navigation" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'}>{menuOpen ? 'Close ×' : 'Menu +'}</button>
         <nav id="navigation" aria-label="Main navigation" className={menuOpen ? 'nav-links open' : 'nav-links'} onClick={() => setMenuOpen(false)}>
-          <a href="#about">About me</a><a href="#gallery">Gallery</a><a href="#resume">Résumé</a><a href="#contact">Contact <span>↗</span></a>
+          <a href="#about">About me</a><a href="#reels">Reels</a><a href="#gallery">Gallery</a><a href="#resume">Résumé</a><a href="#contact">Contact <span>↗</span></a>
         </nav>
       </header>
 
@@ -61,6 +61,14 @@ export default function Home() {
           <p className="body-copy">I was born and raised in Boise, ID where I spent my days camping, hanging out with friends, and swimming. I spent so much time swimming that after graduating from high school, I went on to swim competitively at the collegiate level. After a shoulder injury ended my athletic career, I needed another activity to which I could devote all my time and energy. At the urging of a friend, I auditioned for a local summer stock theatre and the rest is history.</p>
           <p className="body-copy">When not on stage, I love baking, games (board, card, video, you name it), and spending time with my wonderful wife, Emily.</p>
           <div className="facts"><div><span>Voice</span><b>Baritenor · A2–C4</b></div><div><span>Height</span><b>6′ 0″</b></div><div><span>Training</span><b>Kent State · ’28</b></div></div><a className="text-link" href="#resume">View my résumé <span>↘</span></a>
+        </div>
+      </section>
+
+      <section id="reels" className="reels section-pad" aria-labelledby="reels-title">
+        <div className="section-heading"><div><p className="kicker">Watch</p></div><h2 id="reels-title">Reels</h2></div>
+        <div className="reel-grid">
+          <article className="reel-card"><h3>Acting Reel</h3><div className="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/FTTBQx71CMI" title="Brad Motyer acting reel" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div></article>
+          <article className="reel-card"><h3>Vocal Reel</h3><div className="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/CBAo4pMh7DQ" title="Brad Motyer vocal reel" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div></article>
         </div>
       </section>
 
