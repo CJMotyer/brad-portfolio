@@ -57,9 +57,9 @@ export default function Home() {
           <figcaption>Portrait · Photo: Tara Motyer</figcaption>
         </figure>
         <div className="about-copy"><p className="kicker">Biography</p><h2 id="about-title" className="statement">About me</h2>
-          <p className="body-copy">Hi, I’m Brad! I’m an actor and singer working toward my BFA in Musical Theatre at Kent State University, where I expect to graduate in 2028.</p>
-          <p className="body-copy">I’ve performed with Porthouse Theatre, Starlight Mountain Theatre, and Players Guild Theatre. My roles include Motel in <em>Fiddler on the Roof</em>, Troy Bolton in <em>High School Musical</em>, and Dennis in <em>The Play That Goes Wrong</em>. At Kent State, I’ve played Mr Darcy in <em>Pride and Prejudice</em> and Bob Martindale in <em>Perfect Arrangement</em>.</p>
-          <p className="body-copy">My musical background also includes Chamber Singers Choir at The College of Idaho. I’m a baritenor, speak fluent Spanish, and read music. I also do vocal percussion.</p>
+          <p className="body-copy">Hello there! I am a performer currently based near Cleveland, OH and currently working towards a BFA in Musical Theatre from Kent State University.</p>
+          <p className="body-copy">I was born and raised in Boise, ID where I spent my days camping, hanging out with friends, and swimming. I spent so much time swimming that after graduating from high school, I went on to swim competitively at the collegiate level. After a shoulder injury ended my athletic career, I needed another activity to which I could devote all my time and energy. At the urging of a friend, I auditioned for a local summer stock theatre and the rest is history.</p>
+          <p className="body-copy">When not on stage, I love baking, games (board, card, video, you name it), and spending time with my wonderful wife, Emily.</p>
           <div className="facts"><div><span>Voice</span><b>Baritenor · A2–C4</b></div><div><span>Height</span><b>6′ 0″</b></div><div><span>Training</span><b>Kent State · ’28</b></div></div><a className="text-link" href="#resume">View my résumé <span>↘</span></a>
         </div>
       </section>
